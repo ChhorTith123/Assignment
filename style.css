@@ -1,0 +1,154 @@
+* {
+    margin: 0px;
+}
+
+.nav {
+    width: 100%;
+    height: 70px;
+    background-color: rgb(39, 150, 50);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0px;
+    border: 2px solid;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(19, 226, 30);
+}
+
+.title{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+.search img {
+     width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.logo img{
+    width: 60px;
+    height: 60px;
+    margin-left: 10px;
+
+}
+
+.logo img:hover {
+    box-shadow: 5px 5px 5px 5px;
+    background-color: rgb(27, 60, 25);
+}
+
+.search img:hover {
+    box-shadow: 5px 5px 5px 5px;
+    background-color: rgb(27, 60, 25);
+}
+
+a:hover {
+    box-shadow: 3px 3px 3px 3px;
+    background-color: rgb(27, 60, 25);
+}
+
+img {
+    width: 100%;
+    height: 410px;
+    
+}
+
+.nav2 {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(11, 24, 14);
+    height: 70px;
+    align-items: center;
+    position: sticky;
+    top: 70px;
+    width: 100%;
+}
+
+.media {
+    display: flex;
+    position: sticky;
+}
+
+aside {
+    width: 20%;
+    height: 1020px;
+    background-color: rgb(38, 227, 66);
+    text-align: center;
+}
+
+.media img {
+    width: 100%;
+    height: 100%;
+}
+
+.showcard {
+    width: 80%;
+    height: 1000px;
+    background-color: rgb(25, 30, 25);
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: space-evenly   ;
+    align-items: center;
+    padding-top: 20px;
+    gap: 10px;
+
+}
+
+.card img {
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.card {
+    width: 300px;
+    height: 300px;
+    background-color: rgb(55, 158, 71);
+    position: relative;
+    border-radius: 10px;
+}
+
+.sale {
+    width: 50px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: rgb(45, 223, 22);
+    position: absolute;
+    top: 10px;
+    left: 50px;
+}
+
+.buy{
+    width: 70px;
+    height: 25px;
+    position: absolute;
+    right: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: rgba(0, 0, 0, 0.596);
+    color: lightgreen;
+}
+
+.buy:hover{
+    box-shadow: 2px 2px 2px 2px;
+    background-color: rgb(70, 181, 93);
+}
+
+.footer {
+    padding: 5px;
+    width: 100px;
+    height: 20px;
+    align-items: center;
+    background-color: white;
+    position: fixed;
+    bottom: 8px;
+    right: 10px;
+}
